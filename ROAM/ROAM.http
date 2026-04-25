@@ -1,0 +1,6 @@
+@ROAM_HostAddress = http://localhost:5070
+
+GET {{ROAM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
